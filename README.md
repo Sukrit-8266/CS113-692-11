@@ -3,5 +3,3 @@
 
 ## WEEK 1
 Yay
-git config user.email sukrit.kh@ku.th
-git config user.name Baba
